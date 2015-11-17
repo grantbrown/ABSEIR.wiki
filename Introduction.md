@@ -1,0 +1,1 @@
+Welcome to the ABSEIR wiki. The most recent available documentation is available in the package [vignettes](http://grantbrown.github.io/ABSEIR/vignettes/Introduction.html), and information on package installation is available [here](https://github.com/grantbrown/ABSEIR/wiki/Installation).
