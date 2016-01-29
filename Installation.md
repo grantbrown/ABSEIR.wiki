@@ -1,12 +1,34 @@
+0. General Requirements
+=========================
+
+ABSEIR requires a recent version of 64 bit R (>3.0), in addition to several R packages. The following packages are prerequisites:
+
+* Rcpp
+* RcppEigen
+
+These can be installed from within R by running:
+
+    install.packages(c("Rcpp", "RcppEigen"))
+
+In addition, if you would like to avoid running "R CMD INSTALL" manually, you will need to download the devtools package:
+
+    install.packages("devtools")
+
+Once R version 3.3 is released, we will submit ABSEIR to CRAN in order to simplify this process. 
+
 1. Windows
 ==========
 Short Version
 ---------------
-**binary package in preparation - stay tuned**
+We've prepared a binary package for 64 bin versions of R for Windows, hosted in the [releases](https://github.com/grantbrown/releases) repository. For 64 bit R users on Windows platforms, this can be installed by running (in R):
+
+    library(devtools)
+    download.file("https://github.com/grantbrown/releases/raw/master/ABSEIR/ABSEIR_1.1.zip", destfile = "./ABSEIR.zip")
+    RCMD("INSTALL", options="ABSEIR.zip", path = ".")
 
 Long version
 ---------------
-Compiling R packages for Windows operating systems requires the [Rtools](https://cran.r-project.org/bin/windows/Rtools/) software. ABSEIR relies on important features of C++11, which in turn requires a recent version of the GNU compiler toolchain. Fortunately, in preparation for the transition to R version 3.3, the newest version of the Rtools software includes GCC 4.9.3. Unfortunately, until R version 3.3, this will not be the default. To compile ABSEIR from source on a Windows machine therefore requires that you do the following:
+Compiling R packages for Windows operating systems requires the [Rtools](https://cran.r-project.org/bin/windows/Rtools/) software. ABSEIR relies on important features of C++11, which in turn require a recent version of the GNU compiler toolchain. Fortunately, in preparation for the transition to R version 3.3, the newest version of the Rtools software includes GCC 4.9.3. Unfortunately, until R version 3.3, this will not be the default. To compile ABSEIR from source on a Windows machine therefore requires that you do the following:
 
 1. Install the latest version of the Rtools software (Rtools33)
 2. Either during the installation, or after Rtools has been installed, modify your system path to point to the newest available GCC toolchain. 
@@ -15,6 +37,7 @@ This second step requires you to add the value "C:\Rtools\mingw_64\bin" to your 
 
 Once this is complete, you can install the prerequisite R packages (Rcpp/RcppEigen), and then install ABSEIR either from the command line, or by using the devtools package (as described below in the instructions for Linux machines)
 
+This manual editing of the system path should, in principle, be something that we could avoid by using a configure.win file to select the correct toolchain. If you are a configure script wizard, or can point us to a package which successfully uses a configure.win or Makevars file to employ the mingw_64 toolchain, your help in this area would be appreciated. 
 
 2. OSX
 ==========
