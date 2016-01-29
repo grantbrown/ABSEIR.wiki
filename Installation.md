@@ -1,4 +1,4 @@
-Windows
+1. Windows
 ==========
 Short Version
 ---------------
@@ -16,14 +16,14 @@ This second step requires you to add the value "C:\Rtools\mingw_64\bin" to your 
 Once this is complete, you can install the prerequisite R packages (Rcpp/RcppEigen), and then install ABSEIR either from the command line, or by using the devtools package (as described below in the instructions for Linux machines)
 
 
-OSX
+2. OSX
 ==========
 I don't currently have access to a machine running OSX, so if you do and are interested in helping document the installation process, let me know by opening an issue.
 
-Linux
+3. Linux
 ==========
 
-On most modern Linux systems, ABSEIR may be installed using devtools:
+On most modern Linux systems, ABSEIR may be installed easily using devtools:
 
     library(devtools)
     install_git("https://github.com/grantbrown/ABSEIR.git")
@@ -34,7 +34,7 @@ Alternatively, you can clone the repository yourself, and install it from the co
 
     R CMD INSTALL <name of ABSEIR folder>
 
-If you run into problems during package compilation, you probably need to install a more recent version of the GNU compiler suite. On Ubuntu 12.02 (one of the more common distributions using older software), this can be accomplished as follows:
+If you run into problems during package compilation, you probably need to install a more recent version of the GNU compiler suite (>4.8). On Ubuntu 12.02 (one of the more common distributions using older software), this can be accomplished as follows:
 
     sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
     sudo apt-get update -qq -y
