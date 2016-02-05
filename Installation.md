@@ -23,7 +23,7 @@ Short Version
 We've prepared a binary package for 64 bit versions of R for Windows, hosted in the [releases](https://github.com/grantbrown/releases) repository. For 64 bit R users on Windows platforms, this can be installed by running (in R):
 
     library(devtools)
-    download.file("https://github.com/grantbrown/releases/raw/master/ABSEIR/ABSEIR_1.1.zip", destfile = "./ABSEIR.zip")
+    download.file("https://github.com/grantbrown/releases/raw/master/ABSEIR/ABSEIR_1.1.2.zip", destfile = "./ABSEIR.zip")
     RCMD("INSTALL", options="ABSEIR.zip", path = ".")
 
 Long version
