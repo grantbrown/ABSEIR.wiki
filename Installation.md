@@ -10,7 +10,7 @@ It also requires a recent C++ compiler which supports C++ 11. This is now shippe
 
 There have been some reports of installation difficulties with the version of Clang++ bundled on OSX machines; if you have access to such a machine, we would appreciate your feedback on the installation process. 
 
-These can be installed from within R by running:
+The R-package prerequisites can be installed from within R by running:
 
     install.packages(c("Rcpp", "RcppEigen"))
 
